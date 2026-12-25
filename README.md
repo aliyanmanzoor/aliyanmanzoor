@@ -1,6 +1,6 @@
 # Hi, I'm Aliyan 👋
 
-I'm a 2nd-year BS Artificial Intelligence student at NUTECH, Islamabad. I build Python-based ML and data science projects — mostly things that solve real problems with real data.
+I'm a junior year BS Artificial Intelligence student at NUTECH, Islamabad. I build Python-based ML and data science projects — mostly things that solve real problems with real data.
 
 ## What I work with
 `Python` `Scikit-learn` `Pandas` `NumPy` `Matplotlib` `SQLite`
